@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GiveLife — Blood Donation</title>
+  <meta name="description" content="GiveLife — a simple, responsive blood donation website template. Find donors, learn eligibility, register to donate." />
+  <style>
+    /* ===== Reset & base ===== */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.4;color:#111;background:linear-gradient(180deg,#fff 0%, #f7fbff 100%)}
+    a{color:inherit;text-decoration:none}
+
+    /* ===== Layout ===== */
+    .container{max-width:1100px;margin:0 auto;padding:1.25rem}
+    header{background:rgba(255,255,255,0.6);backdrop-filter:blur(6px);position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(0,0,0,0.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+    .brand .logo{width:38px;height:38px;border-radius:8px;background:linear-gradient(135deg,#ff4d4d,#ff9a9a);display:flex;align-items:center;justify-content:center;color:white;font-weight:800}
+    nav ul{display:flex;gap:1rem;align-items:center;margin:0;padding:0;list-style:none}
+    .btn{display:inline-block;padding:0.5rem 0.9rem;border-radius:10px;background:#ff4d4d;color:white;font-weight:600}
+
+    /* ===== Hero ===== */
+    .hero{display:grid;grid-template-columns:1fr;gap:1.25rem;align-items:center;padding:2.25rem 0}
+    .hero-grid{display:flex;flex-direction:column;gap:1rem}
+    .kicker{display:inline-block;background:#fff7f7;color:#b00000;padding:0.25rem 0.6rem;border-radius:999px;font-weight:700;font-size:.85rem}
+    .hero h1{font-size:2rem;margin:0;line-height:1.05}
+    .hero p.lead{color:#374151;margin:0.25rem 0 1rem;max-width:60ch}
+    .hero-cta{display:flex;gap:.75rem;flex-wrap:wrap}
+
+    /* card */
+    .card{background:white;border-radius:14px;padding:1rem;box-shadow:0 6px 20px rgba(16,24,40,0.06);}
+
+    /* stats */
+    .stats{display:flex;gap:0.75rem;flex-wrap:wrap}
+    .stat{flex:1;min-width:130px;text-align:center}
+    .stat h3{margin:0;font-size:1.125rem;color:#ef4444}
+    .stat p{margin:0;color:#6b7280}
+
+    /* sections */
+    section{padding:2rem 0}
+    .grid-3{display:grid;grid-template-columns:repeat(1,1fr);gap:1rem}
+    .feature{display:flex;gap:0.75rem;align-items:flex-start}
+    .feature .icon{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;background:#fff5f5;color:#b91c1c;font-weight:700}
+
+    /* steps */
+    .steps{display:flex;flex-direction:column;gap:.75rem}
+    .step{display:flex;gap:0.75rem;align-items:center}
+    .step .num{width:36px;height:36px;border-radius:50%;background:#ffeaea;color:#b91c1c;display:grid;place-items:center;font-weight:700}
+
+    /* form */
+    form{display:grid;gap:.6rem}
+    label{font-size:.9rem;color:#374151}
+    input,select,textarea{padding:.6rem;border-radius:8px;border:1px solid #e6edf2}
+    textarea{min-height:100px}
+    .row{display:grid;grid-template-columns:1fr;gap:.6rem}
+
+    /* footer */
+    footer{padding:1.25rem 0;color:#6b7280;font-size:.9rem}
+
+    /* responsive */
+    @media(min-width:720px){
+      .hero{grid-template-columns:1fr 420px}
+      .hero h1{font-size:2.4rem}
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+      .row{grid-template-columns:1fr 1fr}
+    }
+
+    /* small utilities */
+    .muted{color:#6b7280}
+    .center{text-align:center}
+    .pill{display:inline-block;padding:.25rem .6rem;border-radius:999px;background:#fff}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">BD</div>
+        <div>
+          <div style="font-size:0.95rem">GiveLife</div>
+          <div style="font-size:0.75rem;color:#6b7280">Donate blood. Save lives.</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li class="muted">Home</li>
+          <li class="muted">About</li>
+          <li class="muted">Find Donors</li>
+          <li><a class="btn" href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <span class="kicker">Urgent</span>
+        <h1>Donate blood — be someone's second chance.</h1>
+        <p class="lead">Every donation can save up to 3 lives. Find local donation camps, check eligibility, or register as a donor. Simple, fast, and life-changing.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#register">Register to Donate</a>
+          <a class="pill" href="#find">Find Donors / Camps</a>
+        </div>
+
+        <div style="margin-top:1rem" class="card stats">
+          <div class="stat">
+            <h3>3</h3>
+            <p>Lives per donation</p>
+          </div>
+          <div class="stat">
+            <h3>25k+</h3>
+            <p>Donors registered</p>
+          </div>
+          <div class="stat">
+            <h3>120+</h3>
+            <p>Active camps</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Quick eligibility</h3>
+        <p class="muted">Most donors are eligible if they:</p>
+        <ul class="muted" style="padding-left:1rem">
+          <li>Are aged between 18–65</li>
+          <li>Weigh at least 50 kg</li>
+          <li>Are healthy and not on restricted medication</li>
+        </ul>
+        <div style="margin-top:0.75rem;display:flex;gap:.5rem">
+          <a class="btn" href="#register">I'm eligible — Register</a>
+          <a class="pill" href="#about">Learn more</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="container">
+      <h2>Why donate?</h2>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card feature">
+          <div class="icon">1</div>
+          <div>
+            <h4 style="margin:0">Save lives</h4>
+            <p class="muted">One donation helps multiple patients — trauma, surgery, cancer care.</p>
+          </div>
+        </div>
+        <div class="card feature">
+          <div class="icon">2</div>
+          <div>
+            <h4 style="margin:0">Free health check</h4>
+            <p class="muted">Donors get a mini health checkup and blood tests.</p>
+          </div>
+        </div>
+        <div class="card feature">
+          <div class="icon">3</div>
+          <div>
+            <h4 style="margin:0">Community care</h4>
+            <p class="muted">A regular donor supports hospitals and emergency care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="find">
+      <div class="card">
+        <h3 style="margin-top:0">Find donors & camps near you</h3>
+        <p class="muted">Search by city, blood group or upcoming camps (this is a UI demo — implement a backend or connect to APIs to make it live).</p>
+        <form style="margin-top:0.75rem">
+          <div class="row">
+            <input type="text" placeholder="City or Zip" aria-label="city" />
+            <select aria-label="blood group">
+              <option value="">Any blood group</option>
+              <option>A+">A+</option>
+              <option>A-">A-</option>
+              <option>B+">B+</option>
+              <option>B-">B-</option>
+              <option>O+">O+</option>
+              <option>O-">O-</option>
+              <option>AB+">AB+</option>
+              <option>AB-">AB-</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:.5rem;margin-top:.6rem">
+            <button class="btn" type="button">Search</button>
+            <button class="pill" type="button">Show all camps</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <h2>How it works</h2>
+      <div class="card steps" style="margin-top:1rem">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <strong>Register</strong>
+            <div class="muted">Fill a quick form so camps can contact you.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <strong>Attend camp</strong>
+            <div class="muted">Get screened and donate at a nearby camp or blood bank.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <strong>Recover & repeat</strong>
+            <div class="muted">Rest, follow care tips, and come back every 3 months (recommended cadence varies by country and blood type).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="register">
+      <div class="card">
+        <h3 style="margin-top:0">Register as a donor</h3>
+        <p class="muted">Enter your details below. This form is a front-end demo — wire up to your backend or service to collect registrations.</p>
+        <form style="margin-top:0.75rem" onsubmit="event.preventDefault(); alert('This is a demo form — connect it to a backend to submit.');">
+          <div class="row">
+            <div>
+              <label for="name">Full name</label>
+              <input id="name" name="name" required placeholder="Your name" />
+            </div>
+            <div>
+              <label for="age">Age</label>
+              <input id="age" name="age" type="number" min="18" max="100" placeholder="Age" />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="blood">Blood group</label>
+              <select id="blood" name="blood">
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+              </select>
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" placeholder="Mobile number" />
+            </div>
+          </div>
+
+          <div>
+            <label for="notes">Any medical notes (optional)</label>
+            <textarea id="notes" name="notes" placeholder="E.g., recent surgery, medication"></textarea>
+          </div>
+
+          <div style="display:flex;gap:.6rem;margin-top:.6rem;align-items:center">
+            <button class="btn" type="submit">Submit registration</button>
+            <div class="muted" style="font-size:.85rem">We respect your privacy — do not share sensitive health details publicly.</div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container center">
+      <div>© <strong>GiveLife</strong> — Built with ❤️ for donors. This template is free to use and modify.</div>
+      <div style="margin-top:.5rem" class="muted">Need help connecting the form to a real backend or adding a donations calendar? Ask me and I can add example code (Node/Express, Firebase, or static hosting)!</div>
+    </div>
+  </footer>
+</body>
+</html>
